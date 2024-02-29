@@ -1,4 +1,4 @@
-# CAD: Photorealistic 3D Generation via Adversarial Distillation
+# CAD: Photorealistic 3D Generation via Adversarial Distillation (CVPR 2024)
 <img src='assets/teaser.png'/>
 
 ### [Project Page](http://raywzy.com/CAD/) | [Paper (ArXiv)](https://arxiv.org/abs/2312.06663) | [Supplemental Material]()
